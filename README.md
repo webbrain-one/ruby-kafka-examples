@@ -1,3 +1,5 @@
+
+
 # Ruby+Kafka Examples
 
 Examples of working with Ruby+Kafka, initially by [Avi Flax](http://aviflax.com/).
@@ -5,6 +7,19 @@ Examples of working with Ruby+Kafka, initially by [Avi Flax](http://aviflax.com/
 Please note: these examples were originally developed in order to be presented live as part of a tech talk. As such there’s little to no written background information or explanation of jargon. If you think those should be added, please open an issue to suggest that.
 
 Please post any and all questions, comments, concerns, suggestions, or any feedback at all as an issue. Thanks!
+
+## Usage
+
+To run these examples, ensure Docker and the Confluent CLI are installed.
+
+1. Start the local Kafka environment:
+   ```bash
+   ./start_confluent_platform.sh
+   ```
+2. Navigate to any numbered example directory (e.g., `1. MRI+JSON Source/`) and run:
+   ```bash
+   ./start.sh
+   ```
 
 ## License
 
